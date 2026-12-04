@@ -1,0 +1,80 @@
+
+# North American (NA)
+
+# New York, New York - United States (NYC)
+
+AMNYCCSW01: 
+  hostname: 172.25.12.24
+  data:
+      city: New York
+      site: NYC
+      region: NA
+  groups:
+      - core
+      - ios
+      - NYC
+      - NA
+AMNYCACC01: 
+  hostname: 172.16.30.7
+  data:
+      city: New York
+      site: NYC
+      region: NA
+  groups:
+      - access
+      - ios
+      - NYC
+      - NA
+AMNYCDMZ01: 
+  hostname: 172.16.30.4
+  data:
+      city: New York
+      site: NYC
+      region: NA
+  groups:
+      - dmz
+      - ios
+      - NYC
+      - NA
+am-NYC-fw1: 
+  hostname: 172.16.136.24
+  data:
+      city: New York
+  groups:
+      - ftd
+
+# Irvine,California - United States (IRV)
+
+AM-IRV-CAA-9300-CSW01: 
+  hostname: 192.168.10.12
+  data:
+      city: Irvine
+      site: IRV
+      region: NA
+  groups:
+      - access
+      - ios
+      - IRV
+      - NA
+AM-IRV-CAA-9300-ACCW02: 
+  hostname: 192.168.10.13
+  data:
+      city: Irvine
+      site: IRV
+      region: NA
+  groups:
+      - access
+      - ios
+      - IRV
+      - NA
+AM-IRV-CAA-9300-ACCW03: 
+  hostname: 192.168.10.11
+  data:
+      city: Irvine
+      site: IRV
+      region: NA
+  groups:
+      - access
+      - ios
+      - IRV
+      - NA      
