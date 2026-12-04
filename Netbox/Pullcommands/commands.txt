@@ -1,1 +1,1 @@
-#Enter your commands here
+#Enter the commands to be executed here
