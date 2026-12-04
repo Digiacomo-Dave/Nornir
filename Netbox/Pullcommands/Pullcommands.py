@@ -7,6 +7,10 @@ from nornir_netmiko.tasks import netmiko_send_command
 from nornir_utils.plugins.functions import print_result
 from nornir.core.task import Task, Result
 
+# This script will execute commands on devices that are listed in Netbox
+# You can specify indivudal devices that are listed in Netbox
+# Or you can execute commands on devices in a specific Site or device that share a common role "ie: Access Switches
+
 
 # --- Setup directories ---
 script_dir = os.path.dirname(os.path.abspath(__file__))
