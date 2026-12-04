@@ -4,6 +4,10 @@ import os
 import getpass
 from netmiko import ConnectHandler
 
+# You can use this script when you want to execute commands onb devices NOT listed in Netbox
+# This will execute any commands on device Ip's listed in the devices.txt file
+
+
 # --- Setup directories ---
 script_dir = os.path.dirname(os.path.abspath(__file__))
 output_dir = os.path.join(script_dir, "output")
