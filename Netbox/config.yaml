@@ -1,0 +1,11 @@
+inventory:
+  plugin: NetBoxInventory2
+  options:
+    nb_url: https://netbox.example.com
+    nb_token: "TOKEN GOES HERE"
+    ssl_verify: nbe-ca.crt
+
+runner:
+  plugin: threaded
+  options:
+    num_workers: 20
