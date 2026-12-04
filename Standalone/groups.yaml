@@ -1,0 +1,78 @@
+ios:
+  platform: cisco_ios
+  port: 22
+  connection_options:
+    netmiko:
+      extras:
+        timeout: 60
+        conn_timeout: 30
+
+        
+ftd:
+  platform: cisco_ftd
+  port: 22
+  connection_options:
+    netmiko:
+      extras:
+        fast_cli: false
+        global_delay_factor: 3
+        timeout: 60
+
+nxos:
+  platform: cisco_nxos
+  port: 22
+  connection_options:
+    netmiko:
+      extras:
+        fast_cli: false
+        global_delay_factor: 3
+        timeout: 60
+
+
+
+common:
+  data:
+    vendor: cisco
+
+# Device Types
+
+access:
+  data:
+    role: access-switch
+
+core:
+  data:
+    role: core-switch
+
+wan:
+  data:
+    role: router
+
+wlc:
+  data:
+    role: wireless_controller
+
+dmz:
+  data:
+    role: dmz_switch
+
+wap:
+  data:
+    role: Wireless_Access_Point
+
+
+# Regions
+
+NA: {}
+LATAM: {}
+EMEA: {}
+APAC: {}
+
+# Site Codes
+
+DEV: {}
+NWR: {}
+NYC: {}
+LAX: {}
+SFO: {}
+ORD: {}
