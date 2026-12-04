@@ -1,1 +1,6 @@
-
+---
+connection_options:
+  netmiko:
+    platform: null   # ← inherited from host or group
+    extras:
+      timeout: 60
