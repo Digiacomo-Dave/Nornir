@@ -9,7 +9,7 @@ network device inventory is managed.
 ## Repository Structure
 
 Nornir/
-├── NetBox/
+├── Netbox/
 │   └── NetBox-based automation scripts
 │
 ├── Standalone/
@@ -19,7 +19,7 @@ Nornir/
 
 ## NetBox-Based Automation
 
-Scripts in the `NetBox` directory use NetBox as the source of truth
+Scripts in the `Netbox` directory use NetBox as the source of truth
 for network device inventory.
 
 These scripts dynamically retrieve device information from NetBox,
